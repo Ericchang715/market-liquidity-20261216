@@ -1,0 +1,1738 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="2026 年 12 月 16 日《理財生活通》朱紀中專訪互動整理，包含 0050 進場情境與台美資金面比較。">
+<meta name="theme-color" content="#f7f3eb">
+<meta name="artifact-type" content="narrative">
+<meta name="design-style" content="broadsheet">
+<title>台美股市年底震盪真相：是 AI 泡沫破裂，還是全球「缺錢」下的信用重估？</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500..800;1,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;700;900&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+
+  /* 1. Broadsheet Palette & Tokens */
+  --background: #f7f3eb;
+  --surface-container-low: #efe8da;
+  --surface-container: #e6ddcc;
+  --surface-container-high: #ddd2be;
+
+  --on-surface: #1a1817;
+  --on-surface-variant: #4d4845;
+
+  --outline: #33302e;
+  --outline-variant: #cdc3b2;
+
+  --primary: #990f3d;
+  --on-primary: #ffffff;
+  --primary-container: #f4dce2;
+  --on-primary-container: #6b0a2a;
+  --secondary: #0d7680;
+  --tertiary: #0f5499;
+  --error: #b3261e;
+  --on-error: #ffffff;
+
+  --data-1: #990f3d;
+  --data-2: #0d7680;
+  --data-3: #0f5499;
+  --data-4: #85530a;
+  --data-context: #bfb5a4;
+
+  /* Fonts (Non-Latin TC listed first, paired with Broadsheet Latin voices) */
+  --font-headline: 'Noto Serif TC', 'Bitter', serif;
+  --font-body: 'Noto Serif TC', 'Source Serif 4', serif;
+  --font-label: 'Noto Sans TC', 'Source Sans 3', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Noto Sans TC', monospace;
+
+  /* Shape */
+  --rounded: 0;
+  --rounded-lg: 0;
+  --rounded-full: 0;
+
+  /* Style Effects */
+  --rule-masthead: 3px double var(--on-surface);
+  --rule-ink: 1px solid var(--on-surface);
+  --rule-section: 2px solid var(--outline);
+  --rule-column: 1px solid var(--outline-variant);
+
+  /* 3. Shared Foundation Tokens */
+  --positive: #0d7680;
+  --positive-ink: #0a5860;
+  --warning: #85530a;
+  --focus: var(--primary);
+
+  /* Narrative Type Scale */
+  --display-size: clamp(2.125rem, 1.35rem + 3.2vw, 3.625rem);
+  --headline-size: clamp(1.5rem, 1.15rem + 1.5vw, 2.25rem);
+  --subhead-size: clamp(1.1875rem, 1.05rem + 0.5vw, 1.4375rem);
+  --body-size: clamp(1.0625rem, 1rem + 0.2vw, 1.125rem);
+  --label-size: 0.8125rem;
+
+  /* Spacing Scale (4pt base) */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 5.5rem;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: clip;
+  margin: 0;
+  padding: 0;
+  background-color: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+
+header {
+  position: static !important;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Page Grid & Layout */
+.page-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-xl);
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-lg) var(--space-3xl);
+}
+
+.page-grid * {
+  min-width: 0;
+}
+
+.prose-col {
+  max-width: 65ch;
+}
+
+/* Masthead */
+.masthead-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-sm) var(--space-lg);
+  border-bottom: var(--rule-masthead);
+  padding-bottom: var(--space-sm);
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--on-surface);
+}
+
+.masthead-desk {
+  color: var(--primary);
+}
+
+.masthead-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-md);
+  align-items: center;
+}
+
+.masthead-nav a {
+  color: var(--on-surface-variant);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  padding: var(--space-xs) 0;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  transition: color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+}
+
+.masthead-nav a:hover {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.masthead {
+  border-bottom: var(--rule-ink);
+  padding-block: var(--space-xl) var(--space-lg);
+}
+
+.masthead-kicker {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--primary);
+  margin: 0 0 var(--space-sm);
+}
+
+h1 {
+  font-family: var(--font-headline);
+  font-weight: 900;
+  font-size: var(--display-size);
+  line-height: 1.15;
+  margin: 0 0 var(--space-md);
+  color: var(--on-surface);
+  max-width: 24ch;
+}
+
+.lede {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
+  line-height: 1.6;
+  color: var(--on-surface-variant);
+  max-width: 56ch;
+  margin: 0 0 var(--space-lg);
+}
+
+.byline-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm) var(--space-xl);
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+  border-top: var(--rule-column);
+  padding-top: var(--space-sm);
+}
+
+.byline-row strong {
+  color: var(--on-surface);
+  font-weight: 700;
+}
+
+/* Broadsheet Hairline Columns (Key Figures Strip) */
+.columns {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  border-bottom: var(--rule-ink);
+  padding-bottom: var(--space-lg);
+}
+
+.columns > * {
+  border-left: var(--rule-column);
+  padding: var(--space-xs) var(--space-lg);
+  background: transparent;
+}
+
+.columns > :first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+
+.columns > :last-child {
+  padding-right: 0;
+}
+
+.kpi-label {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+  margin: 0 0 var(--space-xs);
+}
+
+.kpi-value {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: clamp(1.625rem, 1.3rem + 1.1vw, 2.25rem);
+  line-height: 1.1;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--on-surface);
+  margin: 0 0 var(--space-xs);
+}
+
+.kpi-delta {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--secondary);
+  margin: 0;
+}
+
+.kpi-delta.is-claret {
+  color: var(--primary);
+}
+
+.kpi-delta.is-ink {
+  color: var(--on-surface-variant);
+}
+
+/* Typography & Sections */
+.section-block {
+  border-top: var(--rule-section);
+  padding-top: var(--space-lg);
+  margin-top: var(--space-md);
+}
+
+.section-label {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--primary);
+  margin: 0 0 var(--space-xs);
+}
+
+h2 {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: var(--headline-size);
+  line-height: 1.25;
+  margin: 0 0 var(--space-md);
+  color: var(--on-surface);
+  max-width: 34ch;
+}
+
+h3 {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: var(--subhead-size);
+  line-height: 1.3;
+  margin: var(--space-lg) 0 var(--space-sm);
+  color: var(--on-surface);
+}
+
+p {
+  margin: 0 0 var(--space-md);
+}
+
+.tag {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--secondary);
+  background: transparent;
+  padding: 0;
+  display: inline-block;
+}
+
+.tag-claret {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--primary);
+  background: transparent;
+  padding: 0;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* Editorial Asymmetric Split */
+.editorial-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.editorial-split-wide {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+/* Pull Quote */
+.pull-quote {
+  border-top: var(--rule-ink);
+  border-bottom: var(--rule-ink);
+  padding: var(--space-md) 0;
+  margin: var(--space-lg) 0;
+}
+
+.pull-quote blockquote {
+  font-family: var(--font-headline);
+  font-weight: 600;
+  font-size: clamp(1.1875rem, 1.05rem + 0.5vw, 1.4375rem);
+  line-height: 1.45;
+  color: var(--on-surface);
+  margin: 0 0 var(--space-xs);
+}
+
+.pull-quote cite {
+  font-family: var(--font-label);
+  font-style: normal;
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+}
+
+/* Interactive Panels & Controls (Newsprint Rules, Square Corners, Zero Shadows) */
+.interactive-band {
+  border-top: var(--rule-ink);
+  border-bottom: var(--rule-ink);
+  padding-block: var(--space-lg);
+  margin-block: var(--space-lg);
+}
+
+.panel-aside {
+  background: var(--surface-container-low);
+  border-top: var(--rule-section);
+  border-bottom: var(--rule-ink);
+  padding: var(--space-lg);
+}
+
+.panel-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-sm) var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.panel-title {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: var(--subhead-size);
+  margin: 0;
+  color: var(--on-surface);
+}
+
+.panel-sub {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+  margin: 0;
+}
+
+/* Broadsheet Square Buttons */
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.btn {
+  appearance: none;
+  border-radius: var(--rounded);
+  border: 1px solid var(--outline);
+  background: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  padding: var(--space-sm) var(--space-md);
+  min-height: 44px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+}
+
+.btn:hover {
+  background: var(--surface-container-low);
+  border-color: var(--on-surface);
+}
+
+.btn.is-active,
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--on-primary);
+}
+
+.btn.is-active:hover,
+.btn-primary:hover {
+  background: var(--on-primary-container);
+  border-color: var(--on-primary-container);
+}
+
+.btn-secondary {
+  background: var(--surface-container-low);
+  border-color: var(--outline);
+  color: var(--on-surface);
+}
+
+.btn-secondary:hover {
+  background: var(--surface-container);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Sliders & Inputs */
+.control-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-md);
+  align-items: end;
+  margin-bottom: var(--space-md);
+}
+
+.field-label {
+  display: block;
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--on-surface);
+  margin-bottom: var(--space-xs);
+}
+
+.input-box {
+  border-radius: var(--rounded);
+  border: 1px solid var(--outline);
+  background: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: var(--space-xs) var(--space-sm);
+  min-height: 44px;
+  width: 112px;
+  text-align: right;
+}
+
+.input-box:focus {
+  border-color: var(--primary);
+}
+
+input[type="range"] {
+  width: 100%;
+  min-height: 44px;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+/* Readout Grid */
+.readout-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  border-top: var(--rule-column);
+  padding-top: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.readout-grid > * {
+  border-left: var(--rule-column);
+  padding-inline: var(--space-md);
+}
+
+.readout-grid > :first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+
+.readout-label {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+  margin: 0 0 var(--space-xs);
+}
+
+.readout-val {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: clamp(1.25rem, 1.05rem + 0.6vw, 1.625rem);
+  font-variant-numeric: lining-nums tabular-nums;
+  margin: 0 0 var(--space-xs);
+}
+
+.readout-val.is-pos {
+  color: var(--positive-ink);
+}
+
+.readout-val.is-neg {
+  color: var(--primary);
+}
+
+.readout-note {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+  margin: 0;
+}
+
+/* Charts (SVG Containers) */
+.chart-wrap {
+  width: 100%;
+  min-height: 290px;
+  position: relative;
+}
+
+.chart-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.chart-source {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+  margin-top: var(--space-sm);
+  border-top: var(--rule-column);
+  padding-top: var(--space-xs);
+}
+
+/* Broadsheet Tables */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table.broadsheet-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-body);
+  font-size: 0.96875rem;
+}
+
+table.broadsheet-table th {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+  text-align: left;
+  border-top: var(--rule-ink);
+  border-bottom: var(--rule-ink);
+  padding: var(--space-sm) var(--space-sm);
+}
+
+table.broadsheet-table th.is-num,
+table.broadsheet-table td.is-num {
+  text-align: right;
+  font-family: var(--font-mono);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+table.broadsheet-table td {
+  border-bottom: var(--rule-column);
+  padding: var(--space-sm) var(--space-sm);
+  vertical-align: top;
+}
+
+table.broadsheet-table tr:last-child td {
+  border-bottom: var(--rule-ink);
+}
+
+table.broadsheet-table tr.is-highlighted {
+  background-color: var(--primary-container);
+}
+
+/* Checklist Items (Bottoming Conditions) */
+.checklist-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  border-top: var(--rule-ink);
+}
+
+.check-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--space-md);
+  align-items: start;
+  padding: var(--space-md) 0;
+  border-bottom: var(--rule-column);
+}
+
+.check-item:last-child {
+  border-bottom: var(--rule-ink);
+}
+
+.check-toggle {
+  appearance: none;
+  border-radius: var(--rounded);
+  border: 1px solid var(--outline);
+  background: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  min-width: 112px;
+  min-height: 44px;
+  padding: var(--space-xs) var(--space-sm);
+  cursor: pointer;
+  transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+}
+
+.check-toggle:hover {
+  background: var(--surface-container-low);
+}
+
+.check-toggle[aria-pressed="true"] {
+  background: var(--secondary);
+  border-color: var(--secondary);
+  color: var(--on-primary);
+}
+
+.check-num {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--primary);
+  padding-top: 0.15rem;
+}
+
+.check-title {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1.0625rem;
+  margin: 0 0 var(--space-xs);
+  color: var(--on-surface);
+}
+
+.check-desc {
+  font-size: 0.9375rem;
+  color: var(--on-surface-variant);
+  margin: 0;
+}
+
+/* Status Banner (Filled Panel Note — no teal text inside filled panel) */
+.regime-panel {
+  background: var(--surface-container);
+  border-top: var(--rule-section);
+  border-bottom: var(--rule-ink);
+  padding: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.regime-kicker {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--primary);
+  margin: 0 0 var(--space-xs);
+}
+
+.regime-headline {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: var(--subhead-size);
+  margin: 0 0 var(--space-sm);
+  color: var(--on-surface);
+}
+
+/* Details / Progressive Disclosure */
+details.broadsheet-details {
+  border-top: var(--rule-column);
+  border-bottom: var(--rule-column);
+  padding-block: var(--space-sm);
+  margin-block: var(--space-md);
+}
+
+details.broadsheet-details summary {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: var(--label-size);
+  color: var(--primary);
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+details.broadsheet-details[open] summary {
+  margin-bottom: var(--space-sm);
+}
+
+/* Footer / Sources */
+.sources-footer {
+  border-top: var(--rule-masthead);
+  padding-top: var(--space-lg);
+  margin-top: var(--space-xl);
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+}
+
+/* Reveal Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-md);
+  }
+  .columns > :nth-child(3) {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .editorial-split,
+  .editorial-split-wide {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .page-grid {
+    padding: var(--space-md) var(--space-md) var(--space-2xl);
+    gap: var(--space-lg);
+  }
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .columns > * {
+    border-left: 0;
+    border-top: var(--rule-column);
+    padding: var(--space-sm) 0;
+  }
+  .columns > :first-child {
+    border-top: 0;
+    padding-top: 0;
+  }
+  .readout-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-sm);
+  }
+  .readout-grid > * {
+    border-left: 0;
+    border-top: var(--rule-column);
+    padding: var(--space-sm) 0 0;
+  }
+  .readout-grid > :first-child {
+    border-top: 0;
+    padding-top: 0;
+  }
+  .check-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-sm);
+  }
+  .control-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Mobile reading and touch support. */
+:root { --label-size: 0.875rem; }
+html { font-size: 100%; -webkit-text-size-adjust: 100%; overflow-x: visible; }
+body { font-size: var(--body-size); overflow-x: visible; }
+body, p, h1, h2, h3, h4, a, button { overflow-wrap: anywhere; }
+button, input { touch-action: manipulation; }
+button { white-space: normal; line-height: 1.5; }
+.skip-link { position: absolute; left: 1rem; top: -10rem; z-index: 10; padding: 0.75rem 1rem; color: var(--on-primary); background: var(--primary); font-family: var(--font-label); }
+.skip-link:focus { top: 1rem; }
+section[id] { scroll-margin-top: 1rem; }
+.page-grid { width: 100%; }
+.panel-aside, .regime-panel { padding: clamp(1rem, 2.5vw, 1.5rem); }
+.check-desc, #biz-summary { font-size: 1rem !important; }
+.masthead-nav a { min-width: 44px; }
+.table-wrap, .chart-wrap { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--outline) var(--surface-container-low); }
+.chart-wrap { min-height: 0 !important; padding-block: 0.25rem 0.5rem; }
+.chart-svg { width: 100%; min-width: 40rem; overflow: hidden; }
+.table-wrap { margin-top: 0.25rem; padding-bottom: 0.5rem; }
+.broadsheet-table { min-width: 38rem; }
+.broadsheet-table th, .broadsheet-table td { overflow-wrap: normal; }
+.scroll-hint { color: var(--on-surface-variant); font-family: var(--font-label); font-size: 0.875rem; margin: 0.5rem 0; }
+.input-box { max-width: 100%; font-size: 1rem; }
+details.broadsheet-details summary { list-style: none; }
+details.broadsheet-details summary::before { content: '+'; flex: 0 0 1.25rem; font-size: 1.25rem; }
+details.broadsheet-details[open] summary::before { content: '−'; }
+.reveal { opacity: 1; transform: none; }
+@media (max-width: 640px) {
+  .page-grid { padding: 1rem max(1rem, env(safe-area-inset-right)) 3rem max(1rem, env(safe-area-inset-left)); }
+  .masthead-line { display: block; }
+  .masthead-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.25rem 0.75rem; margin-top: 0.75rem; }
+  .masthead-nav a { padding-block: 0.5rem; line-height: 1.6; border-top: var(--rule-column); }
+  .masthead { padding-block: 1.5rem; }
+  h1 { font-size: clamp(1.75rem, 5.8vw, 2.375rem); line-height: 1.35; max-width: none; }
+  h2 { line-height: 1.4; }
+  .byline-row { gap: 0.5rem; }
+  .byline-row > * { flex-basis: 100%; }
+  .btn-group { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; }
+  .btn-group .btn { width: 100%; padding: 0.625rem 0.75rem; }
+  #sim-0050 .btn-group { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #sim-0050 .btn-group .btn:last-child { grid-column: 1 / -1; }
+  .control-row, .panel-header { gap: 0.75rem; }
+  .input-box { width: 100%; text-align: left; }
+  .check-toggle { width: 100%; min-width: 0; }
+  .check-item { position: relative; padding-top: 1.25rem; }
+  .check-num { padding: 0; }
+  .check-title { line-height: 1.5; }
+  .sources-footer { margin-top: 1rem; }
+  ul { padding-inline-start: 1.25rem; }
+}
+@media print {
+  .skip-link, .masthead-nav, .scroll-hint { display: none; }
+  .page-grid { max-width: none; padding: 0; }
+  .table-wrap, .chart-wrap { overflow: visible; }
+  .chart-svg, .broadsheet-table { min-width: 0; width: 100%; }
+  .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#sec-0050">跳至正文</a>
+<main class="page-grid">
+
+  <!-- MASTHEAD -->
+  <header>
+    <div class="masthead-line">
+      <span class="masthead-desk">財經深度專報・2026 年 12 月 16 日</span>
+      <nav class="masthead-nav" aria-label="章節導覽">
+        <a href="#sec-0050">01｜0050 真相與追高迷思</a>
+        <a href="#sec-ai">02｜輝達轉租與資安標配</a>
+        <a href="#sec-liquidity">03｜台美抽水與 CDS 風暴</a>
+        <a href="#sec-bottom">04｜落底三條件與 2027 策略</a>
+      </nav>
+    </div>
+
+    <div class="masthead">
+      <p class="masthead-kicker">超級央行週特別企劃｜解析《理財生活通》朱紀中（阿中哥）專訪</p>
+      <h1>台美股市年末震盪：不是今年很慘，而是全球「缺錢」下的信用壓力測試</h1>
+      <p class="lede">
+        年底市場氣氛低迷，不少人感嘆「把今年賺的全賠光」，甚至憂心 AI 泡沫破裂。然而攤開數據，代表台股大盤的 0050 年初至今仍上漲 26%，真正令多數人受傷的，不是景氣反轉，而是「最後兩個月追高」加上「全球資金同步抽緊」。
+      </p>
+      <div class="byline-row">
+        <span><strong>對談來賓</strong>：投資理財生活家 朱紀中（阿中哥）</span>
+        <span><strong>節目主持</strong>：夏韻芬（中廣流行網《理財生活通》）</span>
+        <span><strong>觀察節點</strong>：2026/12/16 盤後（台灣央行 12/17 理監事會前夕）</span>
+      </div>
+    </div>
+
+    <!-- KEY METRICS STRIP (Broadsheet Hairline Columns) -->
+    <div class="columns" aria-label="核心市場指標摘要">
+      <div>
+        <p class="kpi-label">0050 年初至今漲幅</p>
+        <p class="kpi-value">+26%</p>
+        <p class="kpi-delta">今日收 86–86.5 元｜4/2 起算仍 +16%</p>
+      </div>
+      <div>
+        <p class="kpi-label">國泰資安 ETF (00875)</p>
+        <p class="kpi-value">+73%</p>
+        <p class="kpi-delta">規模僅 13 億｜11 月底曾漲至 +80%</p>
+      </div>
+      <div>
+        <p class="kpi-label">外資賣超台股抽走資金</p>
+        <p class="kpi-value">近 2 兆</p>
+        <p class="kpi-delta is-claret">新台幣匯出換匯｜銀行同步缺美元</p>
+      </div>
+      <div>
+        <p class="kpi-label">新興雲端 Neocloud CDS</p>
+        <p class="kpi-value">573.6 bps</p>
+        <p class="kpi-delta is-claret">約 +5.7% 違約溢價｜CoreWeave 債息 17%</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1: 0050 & BEHAVIORAL FINANCE -->
+  <section id="sec-0050" class="section-block reveal">
+    <p class="section-label">第一幕｜破除「今年很慘」的記憶錯覺</p>
+    <h2>0050 今年其實大漲 26%，真正賠錢的是「看漲才追高」與「貪念未賣」</h2>
+
+    <div class="editorial-split">
+      <div class="prose-col">
+        <p>
+          節目一開場，主持人夏韻芬便嘆氣今年台股與美股「都很慘」，甚至那斯達克指數出現 150 日均線跌破 200 日均線的技術面「死亡交叉」。但朱紀中（阿中哥）立刻糾正這個說法：<span class="tag-claret">台股並不是今年很慘，而是「最近這兩個月」跌很慘</span>。
+        </p>
+        <p>
+          把過去兩、三年超常漲幅當成日常，胃口被養大後，才會覺得全年上漲 <strong class="num">26%</strong> 叫作「很慘」。更具體來看時間軸：今年 <strong class="num">4 月 2 日</strong>清明連假前夕，市場充斥「清明變盤」的恐慌耳語，當時 0050 價格僅 <strong class="num">73.95 元</strong>；若當時沒有被嚇跑、一路抱到 12 月 16 日收盤 <strong class="num">86–86.5 元</strong>（前日收 85 元），依然享有 <strong class="num">+16%</strong> 的紮實獲利。
+        </p>
+        <p>
+          那究竟是誰在喊破產？答案是在 <strong>8、9、10 月行情最熱</strong>時進場追價的人——不少人買在 <strong class="num">100 元至 116 元</strong>高檔區，一遇回檔一、兩萬點便陷入套牢。
+        </p>
+
+        <div class="pull-quote">
+          <blockquote>「我的個性是『有需要的時候才要賣股票』；市場 FOMO 時大家搶著要，你就分給人家一點。人家倒十張你撿一張，做人要好，微笑曲線自然會出來。」</blockquote>
+          <cite>—— 朱紀中於《理財生活通》談賣股紀律與逆勢心法</cite>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE MODULE 1: 0050 Entry Timing & FOMO Simulator -->
+      <div class="panel-aside" id="sim-0050">
+        <div class="panel-header">
+          <h3 class="panel-title">互動試算：你在 2026 年哪一天買進 0050？</h3>
+          <p class="panel-sub">點擊不同進場節點，對照 12/16 收盤（86.25 元估算）報酬落差</p>
+        </div>
+
+        <div class="btn-group" role="group" aria-label="選擇 0050 進場時機">
+          <button type="button" class="btn is-active" data-entry="jan" onclick="selectEntry('jan', this)" aria-pressed="true">年初長抱 (1月)</button>
+          <button type="button" class="btn" data-entry="apr" onclick="selectEntry('apr', this)" aria-pressed="false">清明恐慌 (4/2)</button>
+          <button type="button" class="btn" data-entry="peak100" onclick="selectEntry('peak100', this)" aria-pressed="false">秋高追價 (100元)</button>
+          <button type="button" class="btn" data-entry="peak116" onclick="selectEntry('peak116', this)" aria-pressed="false">極限 FOMO (116元)</button>
+          <button type="button" class="btn" data-entry="now" onclick="selectEntry('now', this)" aria-pressed="false">今日回檔 (12/16)</button>
+        </div>
+
+        <p class="scroll-hint">圖表可左右滑動查看完整內容</p>
+<div class="chart-wrap" style="min-height: 250px;" tabindex="0" role="region" aria-label="圖表捲動區，可左右滑動">
+          <svg id="chart-0050" class="chart-svg" viewBox="0 0 520 240" role="img" aria-label="2026 年 0050 價格走勢與進場點對照圖">
+            <!-- Horizontal gridlines -->
+            <line x1="46" y1="30" x2="495" y2="30" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="2 3"></line>
+            <line x1="46" y1="80" x2="495" y2="80" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="2 3"></line>
+            <line x1="46" y1="130" x2="495" y2="130" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="2 3"></line>
+            <line x1="46" y1="180" x2="495" y2="180" stroke="var(--on-surface)" stroke-width="1"></line>
+
+            <!-- Y-axis labels -->
+            <text x="40" y="34" text-anchor="end" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">116</text>
+            <text x="40" y="84" text-anchor="end" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">98</text>
+            <text x="40" y="134" text-anchor="end" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">80</text>
+            <text x="40" y="184" text-anchor="end" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">62</text>
+
+            <!-- X-axis labels -->
+            <text x="56" y="202" text-anchor="middle" font-family="var(--font-label)" font-size="11" fill="var(--on-surface-variant)">1月</text>
+            <text x="165" y="202" text-anchor="middle" font-family="var(--font-label)" font-size="11" fill="var(--on-surface-variant)">4/2 清明</text>
+            <text x="295" y="202" text-anchor="middle" font-family="var(--font-label)" font-size="11" fill="var(--on-surface-variant)">8-10月高檔</text>
+            <text x="445" y="202" text-anchor="middle" font-family="var(--font-label)" font-size="11" fill="var(--on-surface-variant)">12/16</text>
+
+            <!-- 0050 Path (stylized trajectory anchored to transcript prices: Jan ~68.5, Apr 2 73.95, Aug-Oct 100-116, Dec 15 85, Dec 16 86.25) -->
+            <polyline
+              points="56,162 110,152 165,147 230,108 280,74 318,30 365,64 415,116 445,113"
+              fill="none"
+              stroke="var(--data-2)"
+              stroke-width="2.5"
+              stroke-linejoin="miter"
+            ></polyline>
+
+            <!-- Reference horizontal line for current price 86.25 (y=113) -->
+            <line x1="46" y1="113" x2="495" y2="113" stroke="var(--data-1)" stroke-width="1" stroke-dasharray="4 3"></line>
+            <text x="492" y="106" text-anchor="end" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--primary)">現價 86–86.5</text>
+
+            <!-- Dynamic Entry Marker & Connector -->
+            <line id="marker-line-0050" x1="56" y1="162" x2="445" y2="113" stroke="var(--primary)" stroke-width="1.5" stroke-dasharray="3 2"></line>
+            <circle id="marker-dot-0050" cx="56" cy="162" r="6" fill="var(--primary)"></circle>
+            <circle cx="445" cy="113" r="4.5" fill="var(--on-surface)"></circle>
+            <text id="marker-label-0050" x="66" y="175" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--primary)">年初 ~68.5 元起漲</text>
+          </svg>
+        </div>
+
+        <div class="readout-grid" aria-live="polite">
+          <div>
+            <p class="readout-label">進場參考價位</p>
+            <p class="readout-val" id="out-0050-price">~68.5 元</p>
+            <p class="readout-note" id="out-0050-date">2026 年初基期</p>
+          </div>
+          <div>
+            <p class="readout-label">至 12/16 報酬</p>
+            <p class="readout-val is-pos" id="out-0050-ret">+26.0%</p>
+            <p class="readout-note" id="out-0050-mood">符合長期投資預期</p>
+          </div>
+          <div>
+            <p class="readout-label">阿中哥診斷</p>
+            <p class="readout-val" id="out-0050-verdict" style="font-size: 1rem; font-family: var(--font-label);">抱穩度過震盪</p>
+            <p class="readout-note" id="out-0050-tip">有資金需求再獲利了結</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Confession & Leverage Lesson -->
+    <div class="interactive-band">
+      <div class="editorial-split-wide">
+        <div>
+          <span class="tag">行為財務學警訊｜夏韻芬的年度「懺悔錄」</span>
+          <h3 style="margin-top: var(--space-xs);">槓桿與貪念：為何從大賺 40% 變成倒賠 20%？</h3>
+          <p>
+            節目中夏韻芬坦承今年犯了投資大忌：由於對部位加上槓桿，台股今年高檔時她的總部位曾獲利 <strong class="num">35%～40%</strong>（帳面賺進數百萬元）。明明今年有不少生活支出需要用錢，卻因為「貪念想等回到最高點的數字才要賣」，結果一路抱上又抱下，目前帳面反轉為虧損 <strong class="num">15%～20%</strong>。
+          </p>
+          <p>
+            阿中哥點出關鍵：<strong>不要用槓桿去賭短線反彈，也不要在不需要錢的時候盲目猜頂，更別在需要用錢的時候捨不得獲利了結</strong>。至於年底進場的「右腳抬高」強勢股訊號，則可觀察如<strong>台光電</strong>（K 線右腳明顯高於左腳，大戶與投信已提前回補）與盤中一度跌破 <strong class="num">2,000 元</strong>隨即吸引承接買盤的<strong>台積電</strong>。
+          </p>
+        </div>
+
+        <div class="panel-aside">
+          <div class="panel-header">
+            <h4 class="panel-title">槓桿與賣股紀律敏感度試算</h4>
+            <p class="panel-sub">調整槓桿倍數，模擬高檔回檔對淨值的衝擊</p>
+          </div>
+          <div class="control-row">
+            <div>
+              <label class="field-label" for="slider-lev">融資／槓桿倍數（1.0x 為純現股，1.5x–2.0x 為高槓桿）</label>
+              <input type="range" id="slider-lev" min="1.0" max="2.5" step="0.1" value="1.8" oninput="syncLevFromSlider(this.value)">
+            </div>
+            <div>
+              <label class="field-label" for="input-lev">倍數設定</label>
+              <input type="number" id="input-lev" inputmode="decimal" class="input-box" min="1.0" max="2.5" step="0.1" value="1.8" oninput="syncLevFromNumber(this.value)">
+            </div>
+          </div>
+
+          <div class="readout-grid">
+            <div>
+              <p class="readout-label">高檔帳面峰值</p>
+              <p class="readout-val is-pos" id="lev-peak">+36.0%</p>
+              <p class="readout-note">未在用錢時分批停利</p>
+            </div>
+            <div>
+              <p class="readout-label">遇 20% 回檔後淨損益</p>
+              <p class="readout-val is-neg" id="lev-now">-18.0%</p>
+              <p class="readout-note" id="lev-note">槓桿放大波段吐回幅度</p>
+            </div>
+            <div>
+              <p class="readout-label">若採「用錢才賣」策略</p>
+              <p class="readout-val is-pos" id="lev-sold">+18.0%</p>
+              <p class="readout-note">高檔先抽回一半現金</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: AI BUSINESS MODEL & 00875 -->
+  <section id="sec-ai" class="section-block reveal">
+    <p class="section-label">第二幕｜AI 商業模式轉骨與被忽略的 73% 飆股</p>
+    <h2>輝達「只租不賣」是長多還是短空？為何 13 億小規模的 00875 狂漲七成？</h2>
+
+    <div class="editorial-split">
+      <div class="prose-col">
+        <p>
+          近期美股科技股破底，除了美國大選後對華鷹派施壓川普、先進晶片出口管制帶來的政治角力外，引爆市場多空論戰的核心，是黃仁勳日前在美國國會情報委員會作證時丟出的震撼彈：為追蹤先進晶片流向，輝達未來可能將晶片保留為自家資產並加裝追蹤裝置，改採<strong class="tag-claret">「只租不賣」模式</strong>。
+        </p>
+        <p>
+          一般媒體與空方分析師直呼這是重大利空：一旦不能一次性賣斷，輝達必須先墊付龐大資本，現金流（Cash Flow）回收速度變慢，未來幾季的營收與獲利成長率勢必低於過去買斷時期。但頂尖半導體分析師卻算出了截然不同的帳——輝達將從「硬體製造公司」蛻變為<strong>「AI 算力服務公司」</strong>。
+        </p>
+        <p>
+          當 <strong>GP300 晶片</strong>在新加坡出租 <strong class="num">3 年</strong>、折舊成本完全攤提完畢後，這批晶片還能運往非洲繼續租賃 <strong class="num">10 年</strong>；全球折舊攤光後仍在穩定收租，長期毛利率與總報酬率反而超越一次性賣斷——就像 Tesla 回收電動車轉作無人計程車隊、或機器人產業綁定軟體更新與維護租約一樣。
+        </p>
+      </div>
+
+      <!-- INTERACTIVE MODULE 2: Nvidia Rent vs Sell Comparison -->
+      <div class="panel-aside">
+        <div class="panel-header">
+          <h3 class="panel-title">輝達商業模式對照：買斷 vs. 只租不賣</h3>
+          <p class="panel-sub">切換觀察期，比較短期營收爆發力與 13 年生命週期總毛利</p>
+        </div>
+
+        <div class="btn-group" role="group" aria-label="切換商業模式視角">
+          <button type="button" class="btn is-active" id="btn-biz-short" onclick="setBizView('short', this)" aria-pressed="true">短線財報視角 (第 1–2 年)</button>
+          <button type="button" class="btn" id="btn-biz-long" onclick="setBizView('long', this)" aria-pressed="false">全生命週期視角 (新加坡 3 年 + 非洲 10 年)</button>
+        </div>
+
+        <p class="scroll-hint">圖表可左右滑動查看完整內容</p>
+<div class="chart-wrap" style="min-height: 230px;" tabindex="0" role="region" aria-label="圖表捲動區，可左右滑動">
+          <svg id="chart-nvidia" class="chart-svg" viewBox="0 0 480 210" role="img" aria-label="輝達一次性賣斷與只租不賣現金流累計比較圖">
+            <line x1="44" y1="30" x2="460" y2="30" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="2 3"></line>
+            <line x1="44" y1="95" x2="460" y2="95" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="2 3"></line>
+            <line x1="44" y1="160" x2="460" y2="160" stroke="var(--on-surface)" stroke-width="1"></line>
+
+            <text x="38" y="34" text-anchor="end" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">高</text>
+            <text x="38" y="99" text-anchor="end" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">中</text>
+            <text x="38" y="164" text-anchor="end" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">0</text>
+
+            <!-- Bars -->
+            <rect id="bar-sell" x="115" y="45" width="84" height="115" fill="var(--data-context)"></rect>
+            <rect id="bar-rent" x="275" y="115" width="84" height="45" fill="var(--data-1)"></rect>
+
+            <text id="val-sell" x="157" y="38" text-anchor="middle" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--on-surface)">一次性認列</text>
+            <text id="val-rent" x="317" y="108" text-anchor="middle" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--primary)">首年現金流壓抑</text>
+
+            <text x="157" y="182" text-anchor="middle" font-family="var(--font-label)" font-size="12" font-weight="700" fill="var(--on-surface)">傳統硬體買斷</text>
+            <text x="317" y="182" text-anchor="middle" font-family="var(--font-label)" font-size="12" font-weight="700" fill="var(--primary)">只租不賣 (HaaS)</text>
+          </svg>
+        </div>
+
+        <p id="biz-summary" style="font-size: 0.9375rem; margin: var(--space-sm) 0 0; color: var(--on-surface);">
+          <strong>市場短線殺盤主因：</strong>放棄一次性買斷後，初期現金回收放緩、資本支出先由輝達承擔，導致財報成長斜率短期鈍化，引發股價破底反應。
+        </p>
+      </div>
+    </div>
+
+    <!-- 00875 & AI Applications -->
+    <div class="section-block" style="border-top: var(--rule-ink); margin-top: var(--space-xl); padding-top: var(--space-lg);">
+      <div class="editorial-split-wide">
+        <div>
+          <span class="tag">隱形冠軍｜規模僅 13 億卻漲贏多數科技股</span>
+          <h3 style="margin-top: var(--space-xs);">從「選配」變「標配」：國泰資安 ETF (00875) 年漲 73% 的結構邏輯</h3>
+          <p>
+            當市場目光全數鎖定半導體與伺服器硬體時，台股中有一檔極少人注意的 ETF——<strong>00875（國泰資安）</strong>，基金規模只有區區 <strong class="num">13 億元</strong>，今年以來漲幅卻高達 <strong class="num">73%</strong>，11 月底至 12 月初高點更曾衝上 <strong class="num">+80%</strong>。
+          </p>
+          <p>
+            這檔 ETF 主要佈局全球大型資安廠（涵蓋歐美龍頭與少數國內標的），第三季財報表現極為強勁。原因在於攻防本質已經改變：過去資安防護靠人腦設計，如今則是<strong>「AI 駭客 vs. AI 白帽防禦」</strong>。駭客只要找到一個破口就能在企業系統內潛伏數月至一年才發動攻擊。企業一旦導入 AI，資安就不再只是保護金控核心機密的「選配」，而是必須全系統覆蓋的<strong>「標準配備」</strong>。
+          </p>
+          <p>
+            除了資安之外，阿中哥也點名 <strong>AI 醫藥應用</strong>（例如莫德納 Moderna 等藥廠運用 AI 加速開發癌症新藥），同樣是 AI 擴張期中不受硬體算力估值修正波及、具實質需求支撐的長線標的。
+          </p>
+        </div>
+
+        <div>
+          <p class="scroll-hint">比較表可左右滑動查看完整內容</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="AI 時代投資主題定位比較表，可左右滑動">
+<table class="broadsheet-table" aria-label="AI 時代投資主題定位比較表">
+            <thead>
+              <tr>
+                <th>投資類別</th>
+                <th>代表標的／案例</th>
+                <th class="is-num">今年表現／關鍵數據</th>
+                <th>產業結構定位</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-highlighted">
+                <td><strong>AI 剛需：資安</strong></td>
+                <td>00875 國泰資安 ETF</td>
+                <td class="is-num">+73%（高點 +80%）</td>
+                <td>由選配升級為企業標配；規模 13 億</td>
+              </tr>
+              <tr>
+                <td><strong>AI 實質應用：生技</strong></td>
+                <td>醫藥 ETF（莫德納等）</td>
+                <td class="is-num">AI 加速新藥開發</td>
+                <td>受惠 AI 研發癌症新藥，走勢強韌</td>
+              </tr>
+              <tr>
+                <td><strong>台股市值權值</strong></td>
+                <td>0050、台積電、台光電</td>
+                <td class="is-num">0050 +26% YTD</td>
+                <td>龍頭融資條件優，右腳墊高見回補</td>
+              </tr>
+              <tr>
+                <td><strong>AI 算力供應鏈</strong></td>
+                <td>輝達 (NVIDIA)</td>
+                <td class="is-num">3 年攤提 + 10 年續租</td>
+                <td>從硬體買斷轉向資產服務收租模式</td>
+              </tr>
+            </tbody>
+          </table>
+</div>
+          <p class="chart-source">資料來源：2026/12/16《理財生活通》朱紀中節目簡報與口述統計。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: LIQUIDITY CRUNCH & CDS -->
+  <section id="sec-liquidity" class="section-block reveal">
+    <p class="section-label">第三幕｜跌勢的真正元兇：台美同步「缺錢」與信用風暴</p>
+    <h2>不是企業賺不到錢，而是 8,000 億美元債市抽水＋外資抽離 2 兆台幣</h2>
+
+    <div class="prose-col">
+      <p>
+        如果 AI 沒有泡沫化、企業財報也沒崩盤，為何過去兩個月台美股市殺得如此慘烈？阿中哥拿出的四張關鍵資金面圖表給了最直接的答案：<strong class="tag-claret">市場真的沒錢了</strong>。
+      </p>
+    </div>
+
+    <!-- INTERACTIVE MODULE 3: Taiwan vs US Liquidity & CDS Ladder -->
+    <div class="interactive-band">
+      <div class="panel-header">
+        <h3 class="panel-title">台美資金「抽水鏈」與信用利差互動解析</h3>
+        <div class="btn-group" style="margin-bottom: 0;" role="group" aria-label="切換台灣或美國資金面解析">
+          <button type="button" class="btn is-active" id="btn-liq-us" onclick="setLiquidityView('us', this)" aria-pressed="true">美國：雲端發債抽水與 CDS 飆升</button>
+          <button type="button" class="btn" id="btn-liq-tw" onclick="setLiquidityView('tw', this)" aria-pressed="false">台灣：外資提款 2 兆與央行利差</button>
+        </div>
+      </div>
+
+      <div id="liq-view-us" class="editorial-split" style="margin-top: var(--space-md);">
+        <div>
+          <h4 style="margin-top: 0; font-family: var(--font-headline);">1. 美債 TGA 停滯與科技巨頭的 8,000 億美元黑洞</h4>
+          <p>
+            觀察美國銀行體系準備金與財政部 TGA 帳戶，過去半年幾乎呈現一條水平線——看似平穩，實則暗潮洶湧。因為美國雲端大廠（Hyperscalers）與甲骨文（Oracle）、CoreWeave 等資料中心巨頭，這段期間不斷透過發債從市場抽走了約 <strong class="num">7,000 億～8,000 億美元</strong>。股市資金被迫大舉賣股填補，才勉強維持住銀行體系水位。
+          </p>
+          <p>
+            更致命的是投機資金的移轉：隨著投資等級科技債殖利率攀升至近 <strong class="num">6%</strong>，避險基金與投機客乾脆不買股票，紛紛湧入買賣<strong>信用違約交換（CDS）</strong>套利。高盛統計前 30 大雲端廠 CDS 籃子已飆至 <strong class="num">180.2 bps（+1.8%）</strong>；新興雲端（Neocloud，含英國延後 IPO 的 NSCALE 等數百家業者）CDS 更衝上 <strong class="num">573.6 bps（約 +5.7%）</strong>；CoreWeave 公司債殖利率甚至一度觸及 <strong class="num">16%～17%</strong>。
+          </p>
+          <p>
+            高利率同時壓垮了美國商業不動產（CRE）與曾經借錢給雲端商買地的<strong>區域性銀行</strong>，<strong>KBW 銀行指數已跌至 7 個月新低</strong>。華爾街大戶正在上演一場對聯準會的<strong class="tag-claret">「以死相逼」</strong>——殺盤殺到小銀行快出事，逼迫 Fed 在明年 1 月或 3 月停止升息。
+          </p>
+        </div>
+
+        <div class="panel-aside">
+          <div class="panel-header">
+            <h4 class="panel-title">美國科技信用與違約溢價階梯</h4>
+            <p class="panel-sub">單位：殖利率或 CDS 加碼幅度（%）</p>
+          </div>
+          <p class="scroll-hint">圖表可左右滑動查看完整內容</p>
+<div class="chart-wrap" style="min-height: 270px;" tabindex="0" role="region" aria-label="圖表捲動區，可左右滑動">
+            <svg class="chart-svg" viewBox="0 0 460 250" role="img" aria-label="美國科技債與雲端廠商 CDS 利差階梯圖">
+              <line x1="165" y1="20" x2="165" y2="215" stroke="var(--on-surface)" stroke-width="1"></line>
+              <line x1="245" y1="20" x2="245" y2="215" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="2 3"></line>
+              <line x1="325" y1="20" x2="325" y2="215" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="2 3"></line>
+              <line x1="405" y1="20" x2="405" y2="215" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="2 3"></line>
+
+              <text x="165" y="232" text-anchor="middle" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">0%</text>
+              <text x="245" y="232" text-anchor="middle" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">6%</text>
+              <text x="325" y="232" text-anchor="middle" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">12%</text>
+              <text x="405" y="232" text-anchor="middle" font-family="var(--font-mono)" font-size="11" fill="var(--on-surface-variant)">18%</text>
+
+              <!-- Row 1: 30大雲端 CDS -->
+              <text x="155" y="45" text-anchor="end" font-family="var(--font-label)" font-size="12" font-weight="700" fill="var(--on-surface)">30大雲端 CDS 溢價</text>
+              <rect x="165" y="30" width="24" height="22" fill="var(--data-3)"></rect>
+              <text x="195" y="45" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--tertiary)">+1.80% (180.2 bps)</text>
+
+              <!-- Row 2: Neocloud CDS -->
+              <text x="155" y="92" text-anchor="end" font-family="var(--font-label)" font-size="12" font-weight="700" fill="var(--on-surface)">Neocloud CDS 籃子</text>
+              <rect x="165" y="77" width="76" height="22" fill="var(--data-2)"></rect>
+              <text x="248" y="92" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--on-surface)">+5.74% (573.6 bps)</text>
+
+              <!-- Row 3: 投資等級科技債 -->
+              <text x="155" y="139" text-anchor="end" font-family="var(--font-label)" font-size="12" font-weight="700" fill="var(--on-surface)">IG 科技債總成本</text>
+              <rect x="165" y="124" width="77" height="22" fill="var(--data-4)"></rect>
+              <text x="248" y="139" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--on-surface)">5.8%–6.0% (含息)</text>
+
+              <!-- Row 4: CoreWeave -->
+              <text x="155" y="186" text-anchor="end" font-family="var(--font-label)" font-size="12" font-weight="700" fill="var(--primary)">CoreWeave 公司債</text>
+              <rect x="165" y="171" width="227" height="22" fill="var(--data-1)"></rect>
+              <text x="398" y="186" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--primary)">16%–17%+</text>
+            </svg>
+          </div>
+          <p class="chart-source">註：投資等級發債基準 4% 加上 1.8% CDS 違約保險即達 5.8%；單做 CDS 套利即吸引大量資金離開股市。</p>
+        </div>
+      </div>
+
+      <div id="liq-view-tw" class="editorial-split" style="margin-top: var(--space-md); display: none;">
+        <div>
+          <h4 style="margin-top: 0; font-family: var(--font-headline);">2. 央行系統回收近 2 兆台幣，美台利差讓熱錢滯留海外</h4>
+          <p>
+            台灣央行總裁雖然口頭強調「台灣不缺錢」，但資金流向揭露了另一面：當外資大賣台股將近 <strong class="num">2 兆元台幣</strong>後，外資並非把台幣留在交割帳戶，而是拿著台幣向央行結匯換成美元匯出。這意味著原本流通在台股與銀行體系中的 <strong class="num">2 兆台幣現金，被直接收回央行系統</strong>，同時台灣本國銀行也面臨美元吃緊的局面。
+          </p>
+          <p>
+            更棘手的是匯率與利率預期：美國一路升息，台灣央行卻屢屢口頭表態「不升息」。在海外擁有龐大美元部位的台灣企業與「假外資（實為台資）」心裡盤算：台灣經濟成長這麼好、央行不可能永遠不升息，不如先把美元放在海外賺高息，等未來央行真的升息再匯回。這正是台幣走貶、台股資金緊縮的結構性癥結。
+          </p>
+        </div>
+
+        <div class="panel-aside">
+          <div class="panel-header">
+            <h4 class="panel-title">12/17 台灣央行理監事會關鍵推演</h4>
+            <p class="panel-sub">超級央行週的資金轉折點</p>
+          </div>
+          <p class="scroll-hint">比較表可左右滑動查看完整內容</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="台灣央行利率決策推演表，可左右滑動">
+<table class="broadsheet-table" aria-label="台灣央行利率決策推演表">
+            <thead>
+              <tr>
+                <th>決策情境</th>
+                <th>市場共識機率</th>
+                <th>對資金面與台股影響</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-highlighted">
+                <td><strong>升息半碼 (+0.125%)</strong></td>
+                <td>市場主流預期</td>
+                <td>宣示跟進收斂利差，可望引導滯留海外的企業美元與台資回流，舒緩台幣貶值與台股抽水壓力。</td>
+              </tr>
+              <tr>
+                <td><strong>維持利率按兵不動</strong></td>
+                <td>次要情境</td>
+                <td>美台利差持續擴大，外資與假外資缺乏匯回誘因，台股資金面緊縮恐延續至明年第一季。</td>
+              </tr>
+            </tbody>
+          </table>
+</div>
+          <p class="chart-source">說明：訪談錄製於 2026/12/16（週三），隔日 12/17（週四）即為台灣央行理監事會議。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: 3 BOTTOMING CONDITIONS & STRATEGY -->
+  <section id="sec-bottom" class="section-block reveal">
+    <p class="section-label">第四幕｜黎明前的檢核清單與 2027 年操作守則</p>
+    <h2>距離真正落底還差哪三個條件？明年起不再「雞犬升天」，只買大不買小</h2>
+
+    <div class="prose-col">
+      <p>
+        面對「現在買是不是接刀子？」這個問題，阿中哥給出務實的分層答案：若以<strong>一年以上長線</strong>來看，這裡確實值得分批承接；但短期還會不會破底「沒有人知道」。想確認市場何時真正落底反彈，必須緊盯<strong>高盛（Goldman Sachs）提出的三個尚未成熟條件</strong>，以及美銀首席分析師 <strong>Michael Hartnett 的兩大反彈訊號</strong>。
+      </p>
+    </div>
+
+    <!-- INTERACTIVE MODULE 4: Bottoming Conditions Checklist -->
+    <div class="interactive-band">
+      <div class="panel-header">
+        <div>
+          <h3 class="panel-title">互動檢核器：市場落底 3+2 關鍵條件追蹤</h3>
+          <p class="panel-sub">點擊右側按鈕切換各條件狀態，模擬 2026 年底「現況」與 2027 年初「條件達成」後的策略轉換</p>
+        </div>
+        <button type="button" class="btn btn-secondary" onclick="resetChecklist()">重設為 12/16 節目現況</button>
+      </div>
+
+      <div class="checklist-grid" id="bottom-checklist">
+        <div class="check-item">
+          <span class="check-num">01</span>
+          <div>
+            <h4 class="check-title">高盛條件一：AI 投資貨幣化確認（融資穩定）</h4>
+            <p class="check-desc">關鍵指標看 <strong>CoreWeave 公司債殖利率</strong>能否守在 17% 以下並逐步回落、不再創高，且大型資本支出案不停擺（避免重演 NSCALE 延後 IPO 或停工）。</p>
+          </div>
+          <button type="button" class="check-toggle" data-idx="0" aria-pressed="false" onclick="toggleCondition(0, this)">尚未成熟</button>
+        </div>
+
+        <div class="check-item">
+          <span class="check-num">02</span>
+          <div>
+            <h4 class="check-title">高盛條件二 ＋ 美銀 Hartnett：聯準會轉鴿／「利率見頂」</h4>
+            <p class="check-desc">明年 <strong>1 月 FOMC</strong> 就算尚未降息，只要明確表態「升息到此為止、不再動作」即屬利率見頂。在此之前，股市反覆打底不急漲，反而有助澆熄通膨火苗。</p>
+          </div>
+          <button type="button" class="check-toggle" data-idx="1" aria-pressed="false" onclick="toggleCondition(1, this)">尚未成熟</button>
+        </div>
+
+        <div class="check-item">
+          <span class="check-num">03</span>
+          <div>
+            <h4 class="check-title">高盛條件三：機構投資者大幅出清股票</h4>
+            <p class="check-desc">短線槓桿與追高浮額徹底清洗，換手給長線低接資金。市場上出現「認賠倒貨求救」反而是打底的必要過程。</p>
+          </div>
+          <button type="button" class="check-toggle" data-idx="2" aria-pressed="false" onclick="toggleCondition(2, this)">進行中 (未畢)</button>
+        </div>
+
+        <div class="check-item">
+          <span class="check-num">04</span>
+          <div>
+            <h4 class="check-title">美銀 Hartnett 訊號二：資本支出重置（含民主黨 4,000 億美元能源稅）</h4>
+            <p class="check-desc">美國民主黨進步派與傳統派達成共識，研擬對資料中心徵收能源稅（10 年預估多收 4,000 億美元）。短線迫使市場重算科技股成本，長線反有助政治底定與估值重置。</p>
+          </div>
+          <button type="button" class="check-toggle" data-idx="3" aria-pressed="false" onclick="toggleCondition(3, this)">利空定價中</button>
+        </div>
+      </div>
+
+      <div class="regime-panel" id="regime-output" aria-live="polite">
+        <p class="regime-kicker" id="regime-kicker">目前判定：0 / 4 項完成｜Q4–Q1 資金最緊縮「打底測試期」</p>
+        <h4 class="regime-headline" id="regime-headline">策略指令：不搶短、不開槓桿，採「定期定額」或「逢恐慌撿 1 股」慢速建倉</h4>
+        <p id="regime-body" style="margin: 0;">
+          從現在到明年第一季是市場最缺錢的時刻，壞消息正被市場拿來「以死相逼」測試底部。保守型投資人可等到 1 月底 Fed 宣布停止升息再買（代價是買在較高水位）；積極型投資人則趁他人殺盤求救時，依微笑曲線分批低接 <strong>0050</strong>、<strong>00875（資安）</strong>與具融資優勢的龍頭股。
+        </p>
+      </div>
+    </div>
+
+    <details class="broadsheet-details">
+      <summary>展開檢視：2027 年選股與資金配置四大鐵則（朱紀中總結）</summary>
+      <div class="prose-col" style="padding-top: var(--space-xs);">
+        <ul>
+          <li><strong>告別「雞犬升天」全面齊漲</strong>：即使 Fed 停止升息，也不會立刻快速降息。資金成本維持高檔下，資金會高度挑剔基本面與融資能力。</li>
+          <li><strong>買大不買小（大型股與市值型 ETF 優先）</strong>：小型股在緊縮環境中發債困難，唯有龍頭大廠享有較低的融資利率，應鎖定 0050 等市值型 ETF 及右腳墊高（如台積電、台光電）之產業龍頭。</li>
+          <li><strong>鎖定 AI 非泡沫化剛需應用</strong>：從硬體算力延伸至「標配化」的網路資安（00875）與 AI 新藥研發（醫藥 ETF）。</li>
+          <li><strong>等待「壞消息不再更差」的淬鍊時刻</strong>：真正的多頭心理素質不是等好消息出現才買，而是在利率見頂、壞消息無法再把股價打下去時，保持紀律進場，並在明年再度全面噴發 FOMO 時記得適時獲利了結。</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="sources-footer">
+    <p style="margin: 0 0 var(--space-xs); color: var(--on-surface); font-weight: 700;">
+      資料來源與免責聲明
+    </p>
+    <p style="margin: 0;">
+      本互動專報內容整理自 2026 年 12 月 16 日中廣流行網 i like radio《理財生活通》節目逐字稿（主持人夏韻芬專訪投資理財生活家朱紀中），並引用節目所提及之高盛（Goldman Sachs）、美國銀行分析師 Michael Hartnett 報告及台股 ETF 公開資訊。所有市場試算與情境推演僅供財經分析與教學演示之用，不構成任何個別投資買賣建議。
+    </p>
+  </footer>
+
+</main>
+
+<script>
+/* 1. 0050 Entry Timing Data & Handler */
+const entryScenarios = {
+  jan: {
+    price: `~68.5 元`,
+    date: `2026 年初長抱基期`,
+    ret: `+26.0%`,
+    retClass: `is-pos`,
+    mood: `符合穩健預期，勿嫌少`,
+    verdict: `抱穩度過震盪`,
+    tip: `若無實際用錢需求無須急著砍倉`,
+    cx: 56,
+    cy: 162,
+    label: `年初 ~68.5 元 (+26%)`,
+    lx: 64,
+    ly: 176
+  },
+  apr: {
+    price: `73.95 元`,
+    date: `4/2 清明連假變盤恐慌前`,
+    ret: `+16.6%`,
+    retClass: `is-pos`,
+    mood: `不信清明變盤鬼話，仍大賺`,
+    verdict: `長期紀律勝出`,
+    tip: `忍過節氣恐慌，報酬依舊紮實`,
+    cx: 165,
+    cy: 147,
+    label: `4/2 73.95 元 (+16%)`,
+    lx: 172,
+    ly: 162
+  },
+  peak100: {
+    price: `100.0 元`,
+    date: `8–10 月市場過熱追高點`,
+    ret: `-13.8%`,
+    retClass: `is-neg`,
+    mood: `被熱度吸引進場而短線套牢`,
+    verdict: `勿殺低・轉長抱`,
+    tip: `高檔敢買、低檔更該分批攤平`,
+    cx: 280,
+    cy: 74,
+    label: `100 元追高區`,
+    lx: 245,
+    ly: 62
+  },
+  peak116: {
+    price: `116.0 元`,
+    date: `波段極限 FOMO 高點`,
+    ret: `-25.6%`,
+    retClass: `is-neg`,
+    mood: `買在成交量最大最樂觀時刻`,
+    verdict: `戒除追高習慣`,
+    tip: `以時間換空間，用閒錢抱過一年`,
+    cx: 318,
+    cy: 30,
+    label: `116 元極限追高`,
+    lx: 328,
+    ly: 34
+  },
+  now: {
+    price: `86.25 元`,
+    date: `12/16 當日收盤 (86–86.5元)`,
+    ret: `0.0%（起跑點）`,
+    retClass: `is-pos`,
+    mood: `比高點已大幅回檔便宜`,
+    verdict: `分批低接起點`,
+    tip: `放眼一年期長線，採微笑曲線承接`,
+    cx: 445,
+    cy: 113,
+    label: `12/16 86–86.5 元`,
+    lx: 350,
+    ly: 132
+  }
+};
+
+function selectEntry(key, btnEl) {
+  const data = entryScenarios[key];
+  if (!data) return;
+
+  const btns = document.querySelectorAll('#sim-0050 .btn[data-entry]');
+  btns.forEach(function(b) { b.classList.remove('is-active'); b.setAttribute('aria-pressed', 'false'); });
+  if (btnEl) { btnEl.classList.add('is-active'); btnEl.setAttribute('aria-pressed', 'true'); }
+
+  const pEl = document.getElementById('out-0050-price');
+  const dEl = document.getElementById('out-0050-date');
+  const rEl = document.getElementById('out-0050-ret');
+  const mEl = document.getElementById('out-0050-mood');
+  const vEl = document.getElementById('out-0050-verdict');
+  const tEl = document.getElementById('out-0050-tip');
+
+  if (pEl) pEl.textContent = data.price;
+  if (dEl) dEl.textContent = data.date;
+  if (rEl) {
+    rEl.textContent = data.ret;
+    rEl.className = 'readout-val ' + data.retClass;
+  }
+  if (mEl) mEl.textContent = data.mood;
+  if (vEl) vEl.textContent = data.verdict;
+  if (tEl) tEl.textContent = data.tip;
+
+  const dot = document.getElementById('marker-dot-0050');
+  const line = document.getElementById('marker-line-0050');
+  const lbl = document.getElementById('marker-label-0050');
+  if (dot) {
+    dot.setAttribute('cx', String(data.cx));
+    dot.setAttribute('cy', String(data.cy));
+  }
+  if (line) {
+    line.setAttribute('x1', String(data.cx));
+    line.setAttribute('y1', String(data.cy));
+  }
+  if (lbl) {
+    lbl.setAttribute('x', String(data.lx));
+    lbl.setAttribute('y', String(data.ly));
+    lbl.textContent = data.label;
+  }
+}
+
+/* 2. Leverage & Discipline Calculator (Dual-Input Sync) */
+function updateLevCalc(rawVal) {
+  const lev = Math.min(2.5, Math.max(1.0, parseFloat(rawVal) || 1.0));
+  /* Base assumption matching host's story: +20% unleveraged rally -> ~36% at 1.8x, followed by -25% peak-to-trough drop */
+  const peakPct = 20 * lev;
+  const currentNet = ((1 + peakPct / 100) * (1 - 0.22 * lev) - 1) * 100;
+  const soldHalf = (peakPct * 0.5) + (currentNet * 0.5);
+
+  const pEl = document.getElementById('lev-peak');
+  const nEl = document.getElementById('lev-now');
+  const sEl = document.getElementById('lev-sold');
+  const noteEl = document.getElementById('lev-note');
+
+  if (pEl) pEl.textContent = `+${peakPct.toFixed(1)}%`;
+  if (nEl) {
+    const sign = currentNet >= 0 ? `+` : ``;
+    nEl.textContent = `${sign}${currentNet.toFixed(1)}%`;
+    nEl.className = 'readout-val ' + (currentNet >= 0 ? 'is-pos' : 'is-neg');
+  }
+  if (sEl) {
+    const signS = soldHalf >= 0 ? `+` : ``;
+    sEl.textContent = `${signS}${soldHalf.toFixed(1)}%`;
+    sEl.className = 'readout-val ' + (soldHalf >= 0 ? 'is-pos' : 'is-neg');
+  }
+  if (noteEl) {
+    noteEl.textContent = lev <= 1.1
+      ? `無槓桿純現股，抗跌韌性較強`
+      : `高槓桿遇 20% 修正極易吐光獲利`;
+  }
+}
+
+function syncLevFromSlider(val) {
+  const numInput = document.getElementById('input-lev');
+  if (numInput) numInput.value = val;
+  updateLevCalc(val);
+}
+
+function syncLevFromNumber(val) {
+  const slider = document.getElementById('slider-lev');
+  const clamped = Math.min(2.5, Math.max(1.0, parseFloat(val) || 1.0));
+  if (slider) slider.value = clamped;
+  updateLevCalc(clamped);
+}
+
+/* 3. Nvidia Business Model Toggle */
+function setBizView(mode, btnEl) {
+  const bShort = document.getElementById('btn-biz-short');
+  const bLong = document.getElementById('btn-biz-long');
+  if (bShort) { bShort.classList.remove('is-active'); bShort.setAttribute('aria-pressed', 'false'); }
+  if (bLong) { bLong.classList.remove('is-active'); bLong.setAttribute('aria-pressed', 'false'); }
+  if (btnEl) { btnEl.classList.add('is-active'); btnEl.setAttribute('aria-pressed', 'true'); }
+
+  const barSell = document.getElementById('bar-sell');
+  const barRent = document.getElementById('bar-rent');
+  const valSell = document.getElementById('val-sell');
+  const valRent = document.getElementById('val-rent');
+  const summary = document.getElementById('biz-summary');
+
+  if (mode === 'short') {
+    if (barSell) { barSell.setAttribute('y', '45'); barSell.setAttribute('height', '115'); }
+    if (barRent) { barRent.setAttribute('y', '115'); barRent.setAttribute('height', '45'); }
+    if (valSell) { valSell.setAttribute('y', '38'); valSell.textContent = `一次性認列`; }
+    if (valRent) { valRent.setAttribute('y', '108'); valRent.textContent = `首年現金流壓抑`; }
+    if (summary) {
+      summary.innerHTML = `<strong>市場短線殺盤主因：</strong>放棄一次性買斷後，初期現金回收放緩、資本支出先由輝達承擔，導致財報成長斜率短期鈍化，引發股價破底反應。`;
+    }
+  } else {
+    if (barSell) { barSell.setAttribute('y', '78'); barSell.setAttribute('height', '82'); }
+    if (barRent) { barRent.setAttribute('y', '32'); barRent.setAttribute('height', '128'); }
+    if (valSell) { valSell.setAttribute('y', '71'); valSell.textContent = `一賣即結束`; }
+    if (valRent) { valRent.setAttribute('y', '25'); valRent.textContent = `折舊攤完續租 10 年`; }
+    if (summary) {
+      summary.innerHTML = `<strong>半導體分析師長多邏輯：</strong>GP300 在新加坡租滿 3 年攤提完折舊後，再轉租非洲使用 10 年；資產零成本後純收租金，長期毛利率反而高於賣斷。`;
+    }
+  }
+}
+
+/* 4. Liquidity View Switcher (US vs Taiwan) */
+function setLiquidityView(region, btnEl) {
+  const bUs = document.getElementById('btn-liq-us');
+  const bTw = document.getElementById('btn-liq-tw');
+  if (bUs) { bUs.classList.remove('is-active'); bUs.setAttribute('aria-pressed', 'false'); }
+  if (bTw) { bTw.classList.remove('is-active'); bTw.setAttribute('aria-pressed', 'false'); }
+  if (btnEl) { btnEl.classList.add('is-active'); btnEl.setAttribute('aria-pressed', 'true'); }
+
+  const vUs = document.getElementById('liq-view-us');
+  const vTw = document.getElementById('liq-view-tw');
+  if (vUs) vUs.style.display = region === 'us' ? 'grid' : 'none';
+  if (vTw) vTw.style.display = region === 'tw' ? 'grid' : 'none';
+}
+
+/* 5. Bottoming Conditions Interactive Checklist */
+const condState = [false, false, false, false];
+const defaultLabels = [`尚未成熟`, `尚未成熟`, `進行中 (未畢)`, `利空定價中`];
+
+function updateRegimeDisplay() {
+  const count = condState.filter(Boolean).length;
+  const kicker = document.getElementById('regime-kicker');
+  const headline = document.getElementById('regime-headline');
+  const body = document.getElementById('regime-body');
+  if (!kicker || !headline || !body) return;
+
+  if (count === 0) {
+    kicker.textContent = `目前判定：0 / 4 項完成｜Q4–Q1 資金最緊縮「打底測試期」`;
+    headline.textContent = `策略指令：不搶短、不開槓桿，採「定期定額」或「逢恐慌撿 1 股」慢速建倉`;
+    body.innerHTML = `從現在到明年第一季是市場最缺錢的時刻，壞消息正被市場拿來「以死相逼」測試底部。保守型投資人可等到 1 月底 Fed 宣布停止升息再買（代價是買在較高水位）；積極型投資人則趁他人殺盤求救時，依微笑曲線分批低接 <strong>0050</strong>、<strong>00875（資安）</strong>與具融資優勢的龍頭股。`;
+  } else if (count < 3) {
+    kicker.textContent = `模擬推演：${count} / 4 項條件浮現｜震盪築底與籌碼換手階段`;
+    headline.textContent = `策略指令：優先鎖定「右腳墊高」的大型權值與 AI 剛需龍頭`;
+    body.innerHTML = `部分訊號開始緩解，但資金成本依然偏高，盤面不可能全面齊漲。資金應集中於具備良好發債融資能力的產業龍頭（如 <strong>0050</strong>、台積電、台光電），避開高槓桿或仰賴高利融資的中小型題材股。`;
+  } else {
+    kicker.textContent = `模擬推演：${count} / 4 項達成｜利率見頂確認・多頭主升結構重啟`;
+    headline.textContent = `策略指令：從防禦轉為積極配置，留意明年全面 FOMO 時「記得適時獲利了結」`;
+    body.innerHTML = `當聯準會確認停止升息、CoreWeave 等雲端融資成本回穩且機構完成出清，市場將從「缺錢測試」轉向重估盈利。記住阿中哥的年度提醒：當明年行情再度全面噴發、所有人搶著要股票時，有資金需求就該分批把籌碼讓給市場。`;
+  }
+}
+
+function toggleCondition(idx, btnEl) {
+  condState[idx] = !condState[idx];
+  if (btnEl) {
+    btnEl.setAttribute('aria-pressed', String(condState[idx]));
+    btnEl.textContent = condState[idx] ? `已確認達成` : defaultLabels[idx];
+  }
+  updateRegimeDisplay();
+}
+
+function resetChecklist() {
+  for (let i = 0; i < condState.length; i++) {
+    condState[i] = false;
+  }
+  const toggles = document.querySelectorAll('#bottom-checklist .check-toggle');
+  toggles.forEach(function(btn, idx) {
+    btn.setAttribute('aria-pressed', 'false');
+    btn.textContent = defaultLabels[idx] || `尚未成熟`;
+  });
+  updateRegimeDisplay();
+}
+
+/* 6. Scroll Reveal via IntersectionObserver */
+(function initReveal() {
+  const els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function(el) { el.classList.add('is-visible'); });
+    return;
+  }
+  const obs = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  els.forEach(function(el) { obs.observe(el); });
+})();
+
+/* Initialize default states */
+updateLevCalc(1.8);
+</script>
+</body>
+</html>
